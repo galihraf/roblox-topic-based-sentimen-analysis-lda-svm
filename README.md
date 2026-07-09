@@ -55,7 +55,7 @@ By merging the SVM sentiment predictions with the LDA topic clusters, the system
 
 ## 📄 Documentation & Resources
 *   **Jupyter Notebook:** The complete Python codebase encompassing the KDD methodology (Scraping, Preprocessing, Modeling, Evaluation, and Visualization) is available in [here](roblox-sentiment-analysis-lda-svm.ipynb).
-*   **Research Paper:** For an in-depth academic breakdown of the methodology, mathematical foundations, and extensive visual maps (Intertopic Distance Maps & Word Clouds), please refer to the attached thesis document: [https://doi.org/10.23960/jitet.v14i2.9336](url).
-
+*   **Published Research:** For an in-depth academic breakdown of the methodology, mathematical foundations, and extensive visual maps, please refer to the published journal article.
+    *   **DOI:** [Read the full paper here (https://doi.org/10.23960/jitet.v14i2.9336)](https://doi.org/10.23960/jitet.v14i2.9336)
 ---
 *Developed by Galih Rafianto*
